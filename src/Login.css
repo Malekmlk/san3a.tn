@@ -1,0 +1,180 @@
+.loginn {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #e3f2fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+  padding: 20px;
+}
+
+.login-container {
+  background-color: #c2d7f2;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-form h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: black;
+  font-family: "Segoe UI", sans-serif;
+  margin-bottom: 10px;
+  position: relative;
+  font-weight: 700;
+}
+
+.login-form h2::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(to right, #0078ff, #00c6ff);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.login-form input {
+  padding: 12px 14px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.65);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form input:focus {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 0 2px #0078ff44;
+}
+
+.login-form button {
+  padding: 12px;
+  background: linear-gradient(to right, #0078ff, #00c6ff);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background: linear-gradient(to right, #006ae0, #00afd4);
+}
+select {
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+select:invalid {
+  color: #999;
+}
+
+.success-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.success-card {
+  background-color: #e1f0ff;
+  border: 2px solid #3a7bd5;
+  color: #1a3e72;
+  border-radius: 12px;
+  padding: 20px 30px;
+  width: 100%;
+  width: 400px;
+  box-shadow: 0 6px 20px rgba(58, 123, 213, 0.3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+  width: "90%";
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+.logout-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background-color: #0056b3;
+}
+.required {
+  color: red;
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.artisan-image-container {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.artisan-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+.custom-phone-input {
+  background: rgba(255, 255, 255, 0.65);
+  border: none;
+  border-radius: 10px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-phone-input:focus {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 0 2px #0078ff44;
+}

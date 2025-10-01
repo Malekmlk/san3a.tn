@@ -1,0 +1,123 @@
+:root {
+  --primary: #2563eb;
+  --light-bg: #f8fafc;
+  --card-bg: #ffffff;
+  --text-color: #1e293b;
+  --muted-text: #64748b;
+  --shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+  --radius: 14px;
+  --transition: all 0.3s ease;
+}
+
+.why_section {
+  padding: 140px 20px;
+  background: var(--light-bg);
+  background: linear-gradient(135deg, #c2d7f2, #a0bfe3);
+  text-align: center;
+}
+
+.why_section h2 {
+  font-size: 2.5rem;
+  color: var(--text-color);
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 30px 25px;
+  border-radius: var(--radius);
+  width: 300px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.card p {
+  color: var(--muted-text);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color: rgb(254, 254, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 60px;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav_links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav_links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.nav_links a:hover {
+  color: var(--primary);
+}
+.logo img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+}
+footer {
+  text-align: center;
+  padding: 20px 20px;
+  font-size: 0.95rem;
+  color: var(--muted-text);
+  background-color: var(--light-bg);
+  border-top: 1px solid #e2e8f0;
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .nav_links {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

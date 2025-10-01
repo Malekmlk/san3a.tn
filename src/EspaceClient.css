@@ -1,0 +1,330 @@
+/* === EspaceClient.css === */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e3f2fd;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.espace-client {
+  max-width: 1000px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1565c0;
+  font-size: 2.2rem;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 0.7rem 1rem;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 1rem;
+  min-width: 200px;
+  background-color: #f0f8ff;
+  outline-color: #1976d2;
+  transition: border-color 0.3s ease;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #1976d2;
+}
+
+.artisan-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.artisan-card {
+  background-color: #f7fbff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 5px solid #2196f3;
+  cursor: pointer;
+}
+
+.artisan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.artisan-card h4 {
+  margin-bottom: 0.5rem;
+  color: #0d47a1;
+}
+
+.artisan-card p {
+  margin: 0.3rem 0;
+  color: #333;
+}
+
+/* ===== MODAL ===== */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(13, 71, 161, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.25);
+  text-align: center;
+  border: 2px solid #90caf9;
+  animation: popIn 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.modal-content h3 {
+  color: #0d47a1;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #90caf9;
+  background-color: #e3f2fd;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.modal-input:focus {
+  border-color: #1976d2;
+}
+
+.modal-content textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #90caf9;
+  background-color: #e3f2fd;
+  resize: none;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  min-height: 100px;
+}
+
+.modal-content textarea:focus {
+  border-color: #1976d2;
+}
+
+.form-error {
+  color: #d32f2f;
+  font-weight: 600;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modal-buttons button:first-child {
+  background-color: #1976d2;
+  color: white;
+}
+
+.modal-buttons button:first-child:hover {
+  background-color: #0d47a1;
+}
+
+.modal-buttons button:last-child {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.modal-buttons button:last-child:hover {
+  background-color: #bdbdbd;
+}
+
+.confirm-button {
+  background-color: #1976d2;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.confirm-button:hover {
+  background-color: #0d47a1;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.artisan-card {
+  background: #f9f9f9;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.artisan-card:hover {
+  transform: scale(1.02);
+}
+
+.artisan-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 2px solid #ccc;
+}
+.messages-container {
+  max-height: 500px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fafafa;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.message-item {
+  border-bottom: 1px solid #ddd;
+  padding: 12px 10px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  border-radius: 5px;
+  margin-bottom: 6px;
+}
+
+.message-item:hover {
+  background-color: #e3f2fd;
+}
+
+.message-item.selected {
+  background-color: #bbdefb;
+  font-weight: 600;
+}
+
+.message-item b {
+  font-size: 1em;
+  color: #0d47a1;
+}
+
+.message-date {
+  font-size: 0.8em;
+  color: #555;
+  margin-top: 4px;
+  margin-bottom: 6px;
+  font-style: italic;
+}
+
+.message-preview {
+  font-size: 0.95em;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.message-details {
+  margin-top: 15px;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #e8f0fe;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.message-details button {
+  margin-top: 12px;
+  padding: 6px 12px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.message-details button:hover {
+  background-color: #0d47a1;
+}
+
+.messages-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.messages-container::-webkit-scrollbar-thumb {
+  background-color: #90caf9;
+  border-radius: 4px;
+}
+
+.messages-container::-webkit-scrollbar-track {
+  background-color: #f0f0f0;
+}
